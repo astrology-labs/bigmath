@@ -1,9 +1,9 @@
 # BigMath
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/mshafiee/bigmath.svg)](https://pkg.go.dev/github.com/mshafiee/bigmath)
+[![Go Reference](https://pkg.go.dev/badge/github.com/astrology-labs/bigmath.svg)](https://pkg.go.dev/github.com/astrology-labs/bigmath)
 [![License: BSD-3-Clause](https://img.shields.io/badge/License-BSD--3--Clause-blue.svg)](https://opensource.org/licenses/BSD-3-Clause)
-[![Go Report Card](https://goreportcard.com/badge/github.com/mshafiee/bigmath)](https://goreportcard.com/report/github.com/mshafiee/bigmath)
-[![codecov](https://codecov.io/gh/mshafiee/bigmath/branch/main/graph/badge.svg)](https://codecov.io/gh/mshafiee/bigmath)
+[![Go Report Card](https://goreportcard.com/badge/github.com/astrology-labs/bigmath)](https://goreportcard.com/report/github.com/astrology-labs/bigmath)
+[![codecov](https://codecov.io/gh/astrology-labs/bigmath/branch/main/graph/badge.svg)](https://codecov.io/gh/astrology-labs/bigmath)
 
 A high-performance arbitrary-precision mathematics library for Go, optimized with assembly implementations for AMD64 and ARM64 architectures. Provides MPFR-compatible algorithms for scientific computing, astronomical calculations, and high-precision numerical analysis.
 
@@ -25,7 +25,7 @@ A high-performance arbitrary-precision mathematics library for Go, optimized wit
 ## Installation
 
 ```bash
-go get github.com/mshafiee/bigmath
+go get github.com/astrology-labs/bigmath
 ```
 
 ## Why bigmath?
@@ -54,7 +54,7 @@ package main
 
 import (
     "fmt"
-    "github.com/mshafiee/bigmath"
+    "github.com/astrology-labs/bigmath"
 )
 
 func main() {
@@ -286,7 +286,7 @@ Read IEEE 754 double precision floating-point numbers directly from binary data 
 ```go
 import (
     "bytes"
-    "github.com/mshafiee/bigmath"
+    "github.com/astrology-labs/bigmath"
 )
 
 // Read double from binary data (little-endian)

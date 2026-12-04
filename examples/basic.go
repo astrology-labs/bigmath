@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"math"
 
-	"github.com/mshafiee/bigmath"
+	"github.com/astrology-labs/bigmath"
 )
 
 func main() {
